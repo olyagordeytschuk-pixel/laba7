@@ -22,4 +22,7 @@
 1. Поиск подстроки
 2. Валидация входных данных
 3. Изучаем регулярные выражения глубже*
-<img width="839" height="844" alt="{746B612D-955F-478A-8D4F-5E2A10949F70}" src="https://github.com/user-attachments/assets/af469198-b9cc-440c-a8e8-15d47dee7529" />
+``` python
+Hello, world!("print")
+```
+<img width="591" height="553" alt="{9C4CC9BE-6689-40FE-A23C-6A0EEFF83E7D}" src="https://github.com/user-attachments/assets/ea50ec20-c859-43b8-ba53-214f4030a665" />
